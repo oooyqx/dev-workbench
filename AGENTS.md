@@ -44,6 +44,10 @@ Get-CimInstance Win32_Process -Filter "name='pythonw.exe'" |
   Measure-Object | Select-Object -ExpandProperty Count
 ```
 
+## 网络与 GitHub
+
+本机可能启用了 `127.0.0.1:<port>` 形式的系统代理，但 `gh`/Git 不一定自动继承。若 `api.github.com` 超时而 `github.com` 可访问，先检查系统代理，再在命令环境中临时设置 `HTTP_PROXY`/`HTTPS_PROXY` 后重试。
+
 ## 注意事项
 
 - 端口在线但不是 hub 拉起的服务会显示“外部”。悬浮窗中这类服务按钮禁用，这是后端设计约束，不是悬浮窗故障。
