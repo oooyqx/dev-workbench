@@ -1,0 +1,27 @@
+{
+  "port": 8630,
+  "projects": [
+    {
+      "id": "dev-workbench",
+      "name": "dev-workbench",
+      "path": ""
+    },
+    {
+      "id": "example-project",
+      "name": "示例项目",
+      "path": "C:\\path\\to\\example-project"
+    }
+  ],
+  "services": [
+    {
+      "id": "example-web",
+      "project": "example-project",
+      "name": "示例 Web 服务",
+      "cmd": "pnpm dev",
+      "cwd": "C:\\path\\to\\example-project",
+      "port": 3000,
+      "url": "http://localhost:3000/",
+      "autostart": false
+    }
+  ]
+}

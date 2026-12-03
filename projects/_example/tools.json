@@ -1,0 +1,26 @@
+{
+  "tools": [
+    {
+      "id": "open-project",
+      "name": "打开项目目录",
+      "description": "在资源管理器中打开注册的项目路径",
+      "cmd": "explorer .",
+      "cwd": "${project.path}",
+      "background": true
+    },
+    {
+      "id": "hello",
+      "name": "示例 Python 脚本",
+      "description": "演示如何执行 projects/<项目id>/scripts 中的脚本",
+      "cmd": "python scripts/hello.py",
+      "cwd": ".",
+      "timeout": 10000
+    },
+    {
+      "id": "open-site",
+      "name": "打开示例网址",
+      "description": "URL 工具会直接调用系统默认浏览器",
+      "url": "https://example.com"
+    }
+  ]
+}
